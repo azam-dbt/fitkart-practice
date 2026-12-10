@@ -1,0 +1,7 @@
+sources:
+  - name: cafe_raw
+    database: cafe_db
+    schema: bronze
+    tables:
+      - name: products_raw
+      - name: orders_raw
